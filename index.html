@@ -81,6 +81,8 @@ main .wrap { padding-top: 72px; padding-bottom: 24px; }
 .list a:hover { text-decoration: underline; }
 .list p { color: var(--mute); }
 .back { margin-bottom: 24px; }
+.about .bio p { max-width: 680px; }
+.about .bio p + p { margin-top: 20px; }
 .client { display: flex; align-items: center; gap: 20px; }
 .client img { width: 112px; height: 112px; object-fit: cover; object-position: center top; display: block; flex: none; }
 .copy { font: inherit; font-size: 15px; line-height: 1.4; color: var(--fg); background: none; border: 1px solid var(--mute); padding: 2px 12px; margin-left: 12px; cursor: pointer; }
@@ -258,11 +260,24 @@ footer .wrap { padding-top: 64px; padding-bottom: 48px; color: var(--mute); font
       <ul class="list block">
         <li class="client"><img src="alex-casbarro.jpg" alt="Alex Casbarro"><div><h3>Alex Casbarro</h3><p>York Catholic District School Board Trustee for Vaughan - Ward 2</p></div></li>
         <li class="client"><img src="sonia-fiorini.jpg" alt="Sonia Fiorini"><div><h3>Sonia Fiorini</h3><p>Councillor for Newmarket - Ward 1</p></div></li>
+        <li class="client"><img src="peter-gentile.jpg" alt="Peter Gentile"><div><h3>Peter Gentile</h3><p>Lead Producer and Founder of MDF Productions</p></div></li>
         <li class="client"><img src="bruce-kelly.jpg" alt="Bruce Kelly"><div><h3>Bruce Kelly</h3><p>Mayor of Carling, Ontario</p></div></li>
         <li class="client"><img src="pamela-mccarthy.jpg" alt="Pamela McCarthy"><div><h3>Pamela McCarthy</h3><p>Former YRDSB Vice Chair, Candidate for Councillor - Newmarket Ward 2</p></div></li>
         <li class="client"><img src="mary-petrolo.jpg" alt="Mary Petrolo"><div><h3>Mary Petrolo</h3><p>York Catholic District School Board Trustee for Vaughan - Ward 1 (Maple and Kleinburg)</p></div></li>
         <li class="client"><img src="mario-racco.jpg" alt="Mario G. Racco"><div><h3>Mario G. Racco</h3><p>Local and Regional Councillor, Vaughan</p></div></li>
       </ul>
+    </div>
+
+    <!-- ABOUT -->
+    <div data-view="about" class="about" hidden>
+      <p class="back"><a href="#" data-go="home">Back</a></p>
+      <h1>About</h1>
+      <div class="bio block">
+        <p>Julian Gentile is a communications professional based in Toronto, Ontario.</p>
+        <p>He holds an Honours Bachelor of Arts in Architectural Studies from the University of Toronto and is currently a Master of Professional Communication candidate at Toronto Metropolitan University.</p>
+        <p>Over the past several years, Julian has worked with political leaders and business professionals to shape their voices, sharpen their messages, and get their ideas heard. He brings a background in design and systems thinking to produce clear, effective communications.</p>
+        <p>He is now building Sidewalk Strategy, a communications firm built to help leaders find their voice, own their message, and make themselves heard.</p>
+      </div>
     </div>
 
     <!-- CONTACT (all views) -->
@@ -276,12 +291,12 @@ footer .wrap { padding-top: 64px; padding-bottom: 48px; color: var(--mute); font
 </main>
 
 <footer>
-  <div class="wrap">Sidewalk Strategy &middot; Canada &middot; &copy; 2026</div>
+  <div class="wrap">Sidewalk Strategy &middot; Canada &middot; &copy; 2026 &middot; <a href="#about" data-go="about">About</a></div>
 </footer>
 
 <script>
 (function () {
-  var VIEWS = ['political', 'community', 'founders', 'clients'];
+  var VIEWS = ['political', 'community', 'founders', 'clients', 'about'];
   var EXPERTISE = ['political', 'community', 'founders'];
   var secs = [].slice.call(document.querySelectorAll('[data-view]'));
   var links = [].slice.call(document.querySelectorAll('.links a'));
